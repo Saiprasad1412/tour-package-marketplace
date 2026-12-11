@@ -1,0 +1,3 @@
+# Deployment
+Local: configure Node 22+ (the preview was built on Node 24), then npm ci and npm run dev. Use npm run build and npm run test:phase-one for a static preview check. Keep preview private and use synthetic fixtures. Existing GitHub main and WanderLust remain untouched.
+Future: separate dev, staging and production identities and data; scoped variables; protected CI checks; signed artifacts; health/readiness checks and rollback playbook. Vercel/other approved cloud, Docker and GitHub Actions are planned, not required by or enabled for this phase. Do not add live credentials to this preview.

@@ -1,0 +1,2 @@
+# API contract plan
+There are no live business APIs in this build. Plan /api/v1 public catalog, authenticated quotes and bookings, tenant-scoped supplier resources, staff-specific case actions and separate provider webhooks. Version error shapes and public payloads, validate all input, require explicit scope checks, apply cursor pagination and rate limits, and preserve request identifiers in diagnostics. Use OpenAPI before public API review. Writes must never accept client totals as authoritative. Webhook events must be authenticated, replay-safe and idempotent.
